@@ -65,7 +65,7 @@ li { padding-left: 2px; margin-bottom: 10px; }
 .news-list li:last-child { border: 0; }
 .news-date { font-size: 13px; color: var(--muted); padding-top: 3px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .news-type { font-weight: 600; color: #745d86; }
-.news-type.award { color: #377c84; }
+.news-type.honor { color: #377c84; }
 .news-type.education { color: #687449; }
 .news-type.funding { color: #487650; }
 .interests { display: flex; flex-wrap: wrap; gap: 9px; margin: 22px 0 0; }
@@ -192,6 +192,9 @@ li { padding-left: 2px; margin-bottom: 10px; }
   .footer-inner p span { display: block; margin: 5px 0 0; }
   .section-nav { gap: 10px 19px; }
 }
+@media (max-width: 500px) {
+  .section-nav { display: grid; grid-template-columns: max-content 1fr; column-gap: 16px; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
   body { font-size: 11pt; color: #111; }
@@ -221,14 +224,45 @@ li { padding-left: 2px; margin-bottom: 10px; }
 .photography-entry strong { display: block; font-size: 21px; margin-bottom: 6px; }
 .photography-entry span span { display: block; color: var(--muted); font-size: 15px; }
 .photography-entry:hover { background: #f5f6f7; text-decoration: none; }
-.photography-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.photography-gallery figure { margin: 0; }
-.photography-gallery img { width: 100%; height: auto; }
+.photography-back { display: inline-block; margin-bottom: 12px; font-size: 14px; text-decoration: none; }
+.photography-back:hover { text-decoration: underline; }
+.photography { container-type: inline-size; }
+.photography figure { margin: 0; min-width: 0; }
+.photography figure a { display: block; }
+.photography img { width: 100%; height: auto; border-radius: 3px; }
+.photography figcaption { display: flex; gap: 5px; align-items: baseline; margin-top: 8px; color: var(--muted); font-size: 14px; }
+.photography figcaption .icon { width: 15px; height: 15px; flex-basis: 15px; align-self: flex-start; margin-top: 4px; }
+.photography-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+.photography-prose p { margin: 0; white-space: pre-wrap; text-wrap: pretty; }
+.photography-prose p:lang(zh-Hant) {
+  font: 18px/1.8 "Songti TC", "Noto Serif TC", "PMingLiU", serif;
+  color: #41474b;
+  line-break: strict;
+}
+.photography-prose p:lang(en) { margin-top: 16px; font-size: 16px; line-height: 1.6; color: #58646a; }
+/* Size each row by the photographs' natural proportions, keeping every frame intact. */
+.photography-gallery { display: flex; flex-wrap: wrap; gap: 26px 20px; }
+.photography-gallery figure { flex: var(--ratio) 1 calc(40% * var(--ratio)); }
+@container (max-width: 775px) {
+  .photography-intro { grid-template-columns: 1fr; gap: 18px; margin-bottom: 26px; padding-bottom: 26px; }
+}
+@container (max-width: 600px) {
+  .photography-gallery { flex-direction: column; }
+  .photography-gallery figure { flex: none; }
+  .photography-prose p:lang(zh-Hant) { font-size: 17px; }
+}
 @media (max-width: 640px) {
   .moment-gallery { gap: 6px; }
   .photography-entry { padding: 18px; gap: 12px; }
   .photography-entry strong { font-size: 18px; }
-  .photography-gallery { grid-template-columns: 1fr; }
 }
 
 /* Urban Group introduction and member portraits. */
