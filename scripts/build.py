@@ -8,6 +8,7 @@ import json
 import re
 from pathlib import Path
 from string import Template
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / 'content/site.json').read_text(encoding='utf-8'))
@@ -78,13 +79,18 @@ def home():
     # Link exact institution/person names without linking Wuhan University of Technology.
     links = DATA.get('about_links', {})
     patterns = [re.escape(name) + ('(?! of Technology)' if name == 'Wuhan University' else '') for name in links]
+    patterns.extend(re.escape(topic) for topic in DATA.get('interests', []))
     def linked_paragraph(text):
         if not patterns:
             return e(text)
         result, start = [], 0
         for match in re.finditer('|'.join(patterns), text):
             result.append(e(text[start:match.start()]))
-            result.append(link(links[match.group()], e(match.group()), external=True))
+            name = match.group()
+            if name in links:
+                result.append(link(links[name], e(name), external=True))
+            else:
+                result.append(f'<strong>{e(name)}</strong>')
             start = match.end()
         result.append(e(text[start:]))
         return ''.join(result)
@@ -107,10 +113,10 @@ def home():
 
 def research():
     themes = ''.join(f'<li><h3>{e(t["title"])}</h3><p>{e(t["text"])}</p></li>' for t in DATA['themes'])
-    return (f'<h1>{e(SITE["research_label"])}</h1><p class="lead">Geospatial approaches to building energy, renewable energy systems, and urban resilience.</p>'
-            '<nav class="section-nav" aria-label="Research sections"><a href="#interests">Research interests</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#patents">Patents</a></nav>'
+    return (f'<h1>{e(SITE["research_label"])}</h1><p class="lead">Geospatial approaches to building energy, power grid, renewable energy systems, and urban resilience.</p>'
+            '<nav class="section-nav" aria-label="Research sections"><a href="#interests">Research interests</a><a href="#publications">Selected publications</a><a href="#projects">Projects</a><a href="#patents">Patents</a></nav>'
             f'{heading("Research interests", "interests")}<ul class="research-themes">{themes}</ul>'
-            f'{heading("Publications", "publications")}'
+            f'{heading("Selected publications", "publications")}'
             f'{papers_html(DATA["publications"])}'
             f'{heading("Research projects", "projects")}{projects_html()}'
             f'{heading("Patents", "patents")}{patents_html()}')
@@ -239,17 +245,36 @@ def moments():
     return result + visitor_map_html()
 
 
+def portfolio_figure(photo, featured=False):
+    src = photo['src']
+    location = photo.get('caption') or Path(unquote(urlsplit(src).path)).stem
+    dimensions = ''
+    ratio = 1
+    if photo.get('width') and photo.get('height'):
+        width, height = int(photo['width']), int(photo['height'])
+        dimensions = f' width="{width}" height="{height}"'
+        ratio = width / height
+    loading = 'eager' if featured else 'lazy'
+    image = f'<img src="{e(src)}" alt="{e(photo["alt"])}"{dimensions} loading="{loading}">'
+    return (f'<figure style="--ratio: {ratio:.5f}">{link(src, image, external=True)}'
+            f'<figcaption>{icon("pin")}{e(location)}</figcaption></figure>')
+
+
 def photography():
-    result = '<a href="moments.html">← Back to Moments</a><h1>My Photography Portfolio</h1>'
-    if not DATA.get('photography'):
+    result = '<a class="photography-back" href="moments.html">← Back to Moments</a><h1>My Photography Portfolio</h1>'
+    photos = DATA.get('photography', [])
+    if not photos:
         return result + '<p class="lead">Photographs will be shared here soon.</p>'
+    result += '<div class="photography">'
+    intro = photos[0].get('intro')
+    if intro:
+        result += (f'<div class="photography-intro">{portfolio_figure(photos[0], featured=True)}'
+                   f'<div class="photography-prose"><p lang="zh-Hant">{e(intro["zh-Hant"])}</p>'
+                   f'<p lang="en">{e(intro["en"])}</p></div></div>')
+        photos = photos[1:]
     result += '<div class="photography-gallery">'
-    for photo in DATA['photography']:
-        result += '<figure>' + link(photo['src'], f'<img src="{e(photo["src"])}" alt="{e(photo["alt"])}" loading="lazy">', external=True)
-        if photo.get('caption'):
-            result += f'<figcaption>{e(photo["caption"])}</figcaption>'
-        result += '</figure>'
-    return result + '</div>'
+    result += ''.join(portfolio_figure(photo) for photo in photos)
+    return result + '</div></div>'
 
 
 PAGES = [
