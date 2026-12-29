@@ -13,31 +13,38 @@
   },
   "site": {
     "year": 2026,
-    "updated": "November 2026",
+    "updated": "December 2026",
     "research_label": "Research",
-    "description": "Shihong Zhang is a postdoctoral researcher at HKUST working on Urban Energy System Modeling and Geographic Information System."
+    "description": "Shihong Zhang is a postdoctoral researcher at HKUST working on Urban Energy System and Geographic Information System."
   },
   "about": [
     "I am a postdoctoral researcher in the Department of Civil and Environmental Engineering at The Hong Kong University of Science and Technology (HKUST), working with Prof. Zhe Wang.",
-    "My research interests lie in Urban Energy System Modeling and Geographic Information System. My work connects geospatial computing with urban building energy modelling, renewable energy systems, and urban energy resilience.",
+    "My research interests lie in Urban Energy System and Geographic Information System. My work connects geospatial computing with urban building energy modelling, renewable energy systems, the power grid, and urban energy resilience.",
     "I received my Ph.D. in Civil Engineering from HKUST in 2026. During my doctoral studies, I was a visiting Ph.D. student in Urban Studies and Planning at the Massachusetts Institute of Technology. I previously received an M.Eng. from Wuhan University and a B.Sc. from Wuhan University of Technology, both in Geographic Information Science."
   ],
   "interests": [
-    "Urban Energy System Modeling",
+    "Urban Energy System",
     "Geographic Information System"
   ],
   "news": [
     {
+      "date": "Dec 2026",
+      "type": "Honor",
+      "text": "Our work “GIS-Enabled Urban Building Energy Modeling” was published as a standalone entry in Springer’s Encyclopedia of GIS.",
+      "url": "https://doi.org/10.1007/978-3-319-23519-6_1737-1",
+      "link_text": "GIS-Enabled Urban Building Energy Modeling"
+    },
+    {
       "date": "Oct 2026",
-      "type": "Award",
+      "type": "Honor",
       "text": "GeoBEM was featured as a highlighted project by the HKUST GREAT Smart Cities Institute (GSCI).",
       "url": "https://gsc.hkust.edu.hk/geobem",
       "link_text": "GeoBEM"
     },
     {
       "date": "Oct 2026",
-      "type": "Award",
-      "text": "Selected as an honoree in the IBPSA-USA 2026–2027 Simulation Showcase.",
+      "type": "Honor",
+      "text": "IBPSA-USA 2026 Selected Research Showcase. The International Building Performance Simulation Association (IBPSA)-USA 2026–2027 Simulation Showcase (US).",
       "url": "https://www.ibpsa.us/",
       "link_text": "IBPSA-USA"
     },
@@ -48,13 +55,13 @@
     },
     {
       "date": "Aug 2026",
-      "type": "Award",
-      "text": "Received the Best Paper Award at the 4th International Conference on Urban Science and Intelligence, Guangzhou."
+      "type": "Honor",
+      "text": "Received the Best Paper Award at the 4th International Conference on Urban Science and Intelligence, Guangzhou, China."
     },
     {
       "date": "Jul 2026",
-      "type": "Award",
-      "text": "Received the Best Paper Award at Nexus Forum 2026, Oxford."
+      "type": "Honor",
+      "text": "Received the Best Paper Award at Nexus Forum 2026, Oxford, UK."
     },
     {
       "date": "Jul 2026",
@@ -63,7 +70,7 @@
     },
     {
       "date": "Jun 2026",
-      "type": "Award",
+      "type": "Honor",
       "text": "Received the Best Paper Award and Best Oral Presentation Award at BAS2026, Hong Kong."
     },
     {
@@ -75,43 +82,43 @@
     },
     {
       "date": "Apr 2026",
-      "type": "Award",
-      "text": "Received the Best Student Paper Award at the 9th International Conference on Energy, Electricity and Power Engineering, Nanjing."
+      "type": "Honor",
+      "text": "Received the Best Student Paper Award at the 9th International Conference on Energy, Electricity and Power Engineering, Nanjing, China."
     },
     {
       "date": "Aug 2025",
-      "type": "Award",
-      "text": "Selected as a winner in the IBPSA-USA 2025–2026 Simulation Showcase.",
+      "type": "Honor",
+      "text": "IBPSA-USA 2025 Selected Research Showcase. The International Building Performance Simulation Association (IBPSA)-USA 2025–2026 Simulation Showcase (US).",
       "url": "https://www.ibpsa.us/",
       "link_text": "IBPSA-USA"
     },
     {
       "date": "Jul 2025",
-      "type": "Award",
+      "type": "Honor",
       "text": "Awarded the 2025–2026 Dissertation Fellowship from the Peking University–Lincoln Institute Center for Urban Development and Land Policy for GIS-empowered Modelling and Analysis for Sustainable Energy Systems and Resilient Cities.",
       "url": "https://plc.pku.edu.cn/en/info/1073/4233.htm",
       "link_text": "Peking University–Lincoln Institute"
     },
     {
       "date": "Jun 2025",
-      "type": "Award",
+      "type": "Honor",
       "text": "Received the Global Research Award from The Hong Kong University of Science and Technology."
     },
     {
       "date": "May 2025",
-      "type": "Award",
+      "type": "Honor",
       "text": "Received the Merit Prize at the 11th Hong Kong University Student Innovation and Entrepreneurship Competition, Hong Kong."
     },
     {
       "date": "Mar 2025",
-      "type": "Award",
+      "type": "Honor",
       "text": "Received the Second Prize at the 7th China Alliance for Heating, Ventilation and Air Conditioning (CAHVAC) Student Competition, Suzhou, China."
     }
   ],
   "themes": [
     {
       "title": "Urban Energy System Modeling",
-      "text": "Urban Building Energy Modeling; Renewable Energy Systems."
+      "text": "Urban Building Energy Modeling; Renewable Energy Systems; Power Grid."
     },
     {
       "title": "Geographic Information System",
@@ -160,12 +167,12 @@
       "url": "https://doi.org/10.1016/j.apenergy.2025.127137"
     },
     {
-      "title": "Urban Energy Resilience under Climate Change: Definition, Quantification, and Enhancement",
-      "authors": "Lu, Q., Zhang, S., Wang, X., Wang, W., Lin, B., & Wang, Z. (2026).",
-      "venue": "Sustainable Cities and Society, 107769.",
-      "year": 2026,
+      "title": "City-scale assessment of building thermal resilience under extreme heat and power outages",
+      "authors": "Lu, Q., Zhang, S., Wang, X., Huang, Q., Cao, X., & Wang, Z. (2027).",
+      "venue": "Applied Energy, 428, 129382.",
+      "year": 2027,
       "status": "published",
-      "url": "https://doi.org/10.1016/j.scs.2026.107769"
+      "url": "https://doi.org/10.1016/j.apenergy.2026.129382"
     },
     {
       "title": "Mitigating Urban Climate-Energy Feedback with Citywide Building-Integrated Photovoltaics Implementation",
@@ -174,6 +181,14 @@
       "year": 2026,
       "status": "published",
       "url": "https://doi.org/10.1016/j.ynexs.2025.100114"
+    },
+    {
+      "title": "Urban Energy Resilience under Climate Change: Definition, Quantification, and Enhancement",
+      "authors": "Lu, Q., Zhang, S., Wang, X., Wang, W., Lin, B., & Wang, Z. (2026).",
+      "venue": "Sustainable Cities and Society, 107769.",
+      "year": 2026,
+      "status": "published",
+      "url": "https://doi.org/10.1016/j.scs.2026.107769"
     },
     {
       "title": "Remote sensing for urban energy systems: bridging Earth Observations with urban-scale energy modeling",
@@ -198,46 +213,6 @@
       "year": 2025,
       "status": "published",
       "url": "https://doi.org/10.1016/j.buildenv.2025.113233"
-    },
-    {
-      "title": "Multi task Learning Framework with Vision Foundation Model for Roof Superstructure segmentation in Aerial Imagery",
-      "authors": "Yao, X., Liang, Z., Zhang, S., Lu, Y., & Li, J. (2026).",
-      "venue": "IEEE Geoscience and Remote Sensing Letters.",
-      "year": 2026,
-      "status": "published",
-      "url": "https://doi.org/10.1109/LGRS.2026.3704175"
-    },
-    {
-      "title": "Comparing Designs for Photovoltaic-Green Roofs: A Year-Long Field Study in a Subtropical Climate",
-      "authors": "Chen, L., Chang, H., Zhang, S., Li, M., Li, L., Karamanis, D., & Wang, Z. (2026).",
-      "venue": "Renewable Energy, 125805.",
-      "year": 2026,
-      "status": "published",
-      "url": "https://doi.org/10.1016/j.renene.2026.125805"
-    },
-    {
-      "title": "Automating exterior BIM for existing buildings using GIS data and UAV-based 3D modeling",
-      "authors": "Duan, Z., Lu, K., Li, M., Zhang, S., Lin, B., & Wang, Z. (2025).",
-      "venue": "Automation in Construction, 178, 106422.",
-      "year": 2025,
-      "status": "published",
-      "url": "https://doi.org/10.1016/j.autcon.2025.106422"
-    },
-    {
-      "title": "Impacts of Photovoltaics and Integrated Green Roofs on Urban Climate: Experimental Insights for Urban Land Surface Modelling",
-      "authors": "Chen, L., Lin, Z., Zhou, Q., Zhang, S., Li, M., & Wang, Z. (2025).",
-      "venue": "Renewable and Sustainable Energy Reviews, 217, 116709.",
-      "year": 2025,
-      "status": "published",
-      "url": "https://doi.org/10.1016/j.rser.2025.115709"
-    },
-    {
-      "title": "Semi-Supervised Domain Adaptation With Dual-Adversarial Learning for Lane Detection",
-      "authors": "Yao, X., Wang, Y., Dai, L., Zhang, S., Dou, M., & Deng, Y. (2024).",
-      "venue": "IEEE Transactions on Automation Science and Engineering.",
-      "year": 2024,
-      "status": "published",
-      "url": "https://doi.org/10.1109/TASE.2024.3451507"
     }
   ],
   "projects": [
@@ -428,7 +403,8 @@
         "International Journal of Digital Earth",
         "Remote Sensing Letters",
         "Geocarto International",
-        "Urban Science"
+        "Urban Science",
+        "International Journal of Applied Earth Observation and Geoinformation"
       ],
       "Built Environment/Energy": [
         "Sustainable Cities and Society",
@@ -449,7 +425,11 @@
         "Energies",
         "Sustainability",
         "Buildings",
-        "Infrastructures"
+        "Infrastructures",
+        "City and Environment Interactions",
+        "Sustainable Energy Technologies and Assessments",
+        "Environmental Impact Assessment Review",
+        "Energy 360"
       ],
       "Others": [
         "Scientific Data",
@@ -458,7 +438,8 @@
         "Discover Artificial Intelligence",
         "Biosystems Engineering",
         "Next Research",
-        "Scientific Reports"
+        "Scientific Reports",
+        "Image and Vision Computing"
       ]
     },
     "memberships": [
@@ -604,39 +585,56 @@
   },
   "photography": [
     {
+      "src": "assets/images/Moments/My%20Photography%20Portfolio/Cambridge%2C%20UK.jpg",
+      "alt": "Two punt poles cross on the River Cam beneath overhanging branches in Cambridge.",
+      "width": 5712,
+      "height": 4284,
+      "intro": {
+        "zh-Hant": "為什麼時隔百年，《再別康橋》依舊動人？不只是優美的辭藻，而是這首詩把離別寫得克制又溫柔。\n\u3000\u3000真正流傳的詩文，寫的從不是某一座橋，某一條河，而是所有人都體會過的，相遇與別離，熱愛與釋懷。",
+        "en": "Why does “A Second Farewell to Cambridge” still move us a century later? Its power lies as much in the restraint and tenderness with which it speaks of parting as in the beauty of its language.\nThe poetry and prose that endure reach beyond any one bridge or river. They speak of experiences we all share — meeting and parting, loving deeply and letting go."
+      }
+    },
+    {
       "src": "assets/images/Moments/My%20Photography%20Portfolio/Beacon%20Hill%2C%20Hong%20Kong.jpeg",
-      "alt": "Beacon Hill, Hong Kong",
-      "caption": "Beacon Hill, Hong Kong"
+      "alt": "A tree-lined street on Beacon Hill looking towards the Hong Kong skyline.",
+      "width": 1206,
+      "height": 1198
     },
     {
-      "src": "assets/images/Moments/My%20Photography%20Portfolio/Beijing.jpeg",
-      "alt": "Beijing",
-      "caption": "Beijing"
+      "src": "assets/images/Moments/My%20Photography%20Portfolio/Beijing%2C%20China.jpeg",
+      "alt": "An artist painting beside the water under yellow autumn leaves in Beijing.",
+      "width": 1206,
+      "height": 1600
     },
     {
-      "src": "assets/images/Moments/My%20Photography%20Portfolio/Boston.jpeg",
-      "alt": "Boston",
-      "caption": "Boston"
+      "src": "assets/images/Moments/My%20Photography%20Portfolio/Boston%2C%20USA.jpeg",
+      "alt": "A bright red heart between buildings at dusk in Boston.",
+      "width": 3024,
+      "height": 4032
     },
     {
-      "src": "assets/images/Moments/My%20Photography%20Portfolio/Clear%20Water%20Beach%2C%20FL%2C%20US.jpeg",
-      "alt": "Clear Water Beach, FL, US",
-      "caption": "Clear Water Beach, FL, US"
+      "src": "assets/images/Moments/My%20Photography%20Portfolio/Clear%20Water%20Beach%2C%20FL%2C%20USA.jpeg",
+      "alt": "Volleyball players silhouetted against the sunset on a Florida beach.",
+      "width": 3213,
+      "height": 5712
     },
     {
-      "src": "assets/images/Moments/My%20Photography%20Portfolio/MIT.jpeg",
-      "alt": "MIT",
-      "caption": "MIT"
+      "src": "assets/images/Moments/My%20Photography%20Portfolio/Sydney%2C%20Australia.jpeg",
+      "alt": "Crowds along the waterfront outside the Sydney Opera House at twilight.",
+      "width": 4284,
+      "height": 5712
     },
     {
-      "src": "assets/images/Moments/My%20Photography%20Portfolio/Sydney.jpeg",
-      "alt": "Sydney",
-      "caption": "Sydney"
+      "src": "assets/images/Moments/My%20Photography%20Portfolio/MIT%2C%20USA.jpeg",
+      "alt": "The illuminated dome and windows of an MIT building at night.",
+      "width": 4032,
+      "height": 3024
     },
     {
       "src": "assets/images/Moments/My%20Photography%20Portfolio/Victoria%20Harbour%2C%20Hong%20Kong.jpeg",
-      "alt": "Victoria Harbour, Hong Kong",
-      "caption": "Victoria Harbour, Hong Kong"
+      "alt": "Hong Kong’s illuminated skyline reflected in Victoria Harbour.",
+      "width": 1206,
+      "height": 1186
     }
   ],
   "team_intro": "We are the Urban Group within the Smart Building and Construction Lab at the Hong Kong University of Science and Technology (HKUST). Our team brings together diverse backgrounds in geographic information science (GIS), architecture, urban planning, and environmental science. Our research spans GIS, urban energy systems, urban sustainability, and resilience, with a shared goal of advancing more sustainable and resilient cities.",
