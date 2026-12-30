@@ -595,22 +595,40 @@
       }
     },
     {
-      "src": "assets/images/Moments/My%20Photography%20Portfolio/Beacon%20Hill%2C%20Hong%20Kong.jpeg",
-      "alt": "A tree-lined street on Beacon Hill looking towards the Hong Kong skyline.",
-      "width": 1206,
-      "height": 1198
-    },
-    {
       "src": "assets/images/Moments/My%20Photography%20Portfolio/Beijing%2C%20China.jpeg",
       "alt": "An artist painting beside the water under yellow autumn leaves in Beijing.",
       "width": 1206,
-      "height": 1600
+      "height": 1600,
+      "reflection": {
+        "zh-Hant": "人既要被繁華震撼過，也要被質樸感動過。\n這兩種體會間正好能丈量一個生命能擁有的寬度。",
+        "en": "We should all know what it is to be dazzled by splendour and moved by simplicity. The distance between those two feelings measures the breadth of a life."
+      }
+    },
+    {
+      "src": "assets/images/Moments/My%20Photography%20Portfolio/West%20Kowloon%20Cultural%20District%2C%20Hong%20Kong.jpeg",
+      "alt": "Two views from West Kowloon of festive lights reflected in Victoria Harbour, with the Chinese characters for Merry Christmas appearing in sequence.",
+      "width": 4590,
+      "height": 6116,
+      "reflection": {
+        "zh-Hant": "世間所有的相遇都藏著久別重逢的溫柔。",
+        "en": "Every encounter holds the tenderness of meeting again after years apart."
+      }
     },
     {
       "src": "assets/images/Moments/My%20Photography%20Portfolio/Boston%2C%20USA.jpeg",
       "alt": "A bright red heart between buildings at dusk in Boston.",
       "width": 3024,
-      "height": 4032
+      "height": 4032,
+      "reflection": {
+        "zh-Hant": "西方是海洋文明，每一次出發都可能是永別，所以人們熱情，高聲表達愛意；\n東方是農耕文明，人們等待耕地，等待播種，等待豐收，他們一生都在等待，於是愛內斂，潤物無聲。",
+        "en": "In the seafaring West, every departure could be a final farewell. So people speak their love aloud, with all the warmth they feel.\nIn the agrarian East, people wait to till the earth, wait to sow, wait to reap. A lifetime passes in waiting, and love grows quiet, like rain that nourishes without a sound."
+      }
+    },
+    {
+      "src": "assets/images/Moments/My%20Photography%20Portfolio/Beacon%20Hill%2C%20Hong%20Kong.jpeg",
+      "alt": "A tree-lined street on Beacon Hill looking towards the Hong Kong skyline.",
+      "width": 1206,
+      "height": 1198
     },
     {
       "src": "assets/images/Moments/My%20Photography%20Portfolio/Clear%20Water%20Beach%2C%20FL%2C%20USA.jpeg",
