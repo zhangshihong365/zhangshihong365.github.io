@@ -217,7 +217,12 @@ def cv():
 
 
 def moments():
-    result = '<h1>Moments</h1><p class="lead">Beyond the research — people, places, and everyday discoveries.</p>'
+    result = ('<h1>Moments</h1>'
+              '<a class="photography-entry" href="photography.html">'
+              f'{icon("camera")}<span><strong>My Photography Portfolio</strong>'
+              '<span>A collection of places, light, and everyday moments.</span></span>'
+              f'{icon("arrow")}</a>'
+              '<p class="lead">Beyond the research — people, places, and everyday discoveries.</p>')
     for m in DATA['moments']:
         result += '<article class="moment">'
         if m.get('date'):
@@ -238,10 +243,6 @@ def moments():
                 result += '</figure>'
             result += '</div>'
         result += '</article>'
-    result += ('<a class="photography-entry" href="photography.html">'
-               f'{icon("camera")}<span><strong>My Photography Portfolio</strong>'
-               '<span>A collection of places, light, and everyday moments.</span></span>'
-               f'{icon("arrow")}</a>')
     return result + visitor_map_html()
 
 
@@ -260,6 +261,11 @@ def portfolio_figure(photo, featured=False):
             f'<figcaption>{icon("pin")}{e(location)}</figcaption></figure>')
 
 
+def photography_prose(text):
+    return (f'<div class="photography-prose"><p lang="zh-Hant">{e(text["zh-Hant"])}</p>'
+            f'<p lang="en">{e(text["en"])}</p></div>')
+
+
 def photography():
     result = '<a class="photography-back" href="moments.html">← Back to Moments</a><h1>My Photography Portfolio</h1>'
     photos = DATA.get('photography', [])
@@ -269,11 +275,17 @@ def photography():
     intro = photos[0].get('intro')
     if intro:
         result += (f'<div class="photography-intro">{portfolio_figure(photos[0], featured=True)}'
-                   f'<div class="photography-prose"><p lang="zh-Hant">{e(intro["zh-Hant"])}</p>'
-                   f'<p lang="en">{e(intro["en"])}</p></div></div>')
+                   f'{photography_prose(intro)}</div>')
         photos = photos[1:]
+    stories = [photo for photo in photos if photo.get('reflection')]
+    if stories:
+        result += '<div class="photography-stories" id="reflections">'
+        for photo in stories:
+            result += (f'<article class="photography-story">{portfolio_figure(photo)}'
+                       f'{photography_prose(photo["reflection"])}</article>')
+        result += '</div>'
     result += '<div class="photography-gallery">'
-    result += ''.join(portfolio_figure(photo) for photo in photos)
+    result += ''.join(portfolio_figure(photo) for photo in photos if not photo.get('reflection'))
     return result + '</div></div>'
 
 
